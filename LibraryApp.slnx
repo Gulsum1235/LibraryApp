@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LibraryApp.Business/LibraryApp.Business.csproj" />
+  <Project Path="LibraryApp.DataAccess/LibraryApp.DataAccess.csproj" />
+  <Project Path="LibraryApp.Entites/LibraryApp.Entities.csproj" />
+  <Project Path="LibraryApp.UI/LibraryApp.UI.csproj" />
+</Solution>
